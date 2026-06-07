@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('.delete-confirm').forEach(function(b){b.addEventListener('click',function(e){if(!confirm('本当に削除しますか？'))e.preventDefault();});});});
